@@ -1,5 +1,11 @@
 [
  {
+  "id": "gothic",
+  "title": "The Overgrown Cathedral",
+  "category": "Architecture",
+  "en": "From a shadowed balcony, a lone visitor looks across a ruined Gothic courtyard. Warm light catches the ivy and carved arches, while distant towers fade into the mist."
+ },
+ {
   "id": "2",
   "title": "Sunfall",
   "category": "Worlds",
