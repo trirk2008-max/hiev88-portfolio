@@ -4,5 +4,7 @@
 <p id="note">Publishing is restricted to the owner's computer. Start HIEV88 Admin on that computer, then open the local editor.</p>
 <a id="open" class="cta" href="http://127.0.0.1:47631/admin/">Open local editor ↗</a>
 <div id="editor" hidden><label>Publishing PIN<input id="key" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label>
-<label>Add up to 10 images (JPG, PNG or WebP)<input type="file" multiple accept="image/jpeg,image/png,image/webp" id="files"></label>
+<style>article{scroll-margin-top:120px}.paste{border:1px dashed var(--gold);padding:18px;border-radius:8px;margin:18px 0}kbd{color:var(--gold);font-weight:bold}</style>
+<div class="paste"><p>Paste images anywhere with <kbd>Ctrl + V</kbd> or <kbd>⌘ + V</kbd></p>
+<label>Or choose files · Up to 10 images (JPG, PNG or WebP)<input type="file" multiple accept="image/jpeg,image/png,image/webp" id="files"></label></div>
 <aside><button id="save" class="cta" disabled>Publish changes</button><output id="status" aria-live="polite">Loading…</output></aside><section id="rows"></section></div></main><script src="admin.js"></script></html>

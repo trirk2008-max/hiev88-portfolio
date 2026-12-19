@@ -23,12 +23,29 @@ fetch('../gallery.json',{cache:'no-store'}).then(r=>r.json()).then(data=>{
 }).catch(()=>msg('Reload to retry.'))
 $('files').onchange=e=>{
  const files=[...e.target.files];e.target.value=''
- if(!items||files.length+pending.size>10||files.some(f=>!['image/jpeg','image/png','image/webp'].includes(f.type)))return msg('Check file types and count.')
+ addImages(files)
+}
+document.addEventListener('paste',e=>{
+ const files=Array.from(e.clipboardData?.files||[]).filter(f=>f.type.startsWith('image/'))
+ if(!files.length)return
+ e.preventDefault()
+ addImages(files)
+})
+function addImages(files){
+ if(!files.length||$('files').disabled)return
+ if(!items)return msg('Wait for the gallery to load, then try again.')
+ if(files.length+pending.size>10)return msg('Up to 10 new images at once. '+pending.size+' already added.')
+ if(files.some(f=>!['image/jpeg','image/png','image/webp'].includes(f.type)))return msg('Use JPG, PNG or WebP images.')
  for(const f of files){
  const a={id:crypto.randomUUID(),title:f.name.replace(/\.[^.]+$/,''),category:'Worlds',en:''}
  pending.set(a.id,f);items.unshift(a);row(a,f);dirty=true
  }
- msg(pending.size+' new images')
+ msg(pending.size===1?'1 new image':pending.size+' new images')
+ const first=$('rows').firstElementChild
+ first.scrollIntoView({block:'start'})
+ const title=first.querySelector('input')
+ title.focus({preventScroll:true})
+ title.select()
 }
 async function encode(file){
  const bitmap=await createImageBitmap(file)
