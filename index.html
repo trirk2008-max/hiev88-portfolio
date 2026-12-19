@@ -1,0 +1,53 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HIEV88 — Roblox Builder & 3D Modeler</title>
+<meta name="description" content="Explore HIEV88's Roblox environments, architecture, landscapes and stylized maps."><link rel="stylesheet" href="style.css">
+<header><a class="brand" href="#"><svg width="34" height="30" viewBox="0 0 34 30" fill="currentColor"><path d="M6 1h8l-2 10h10l2-10h8l-6 28h-8l2-11H10L8 29H0z"/></svg>HIEV88</a><nav><a href="#work" data-vi="Tác phẩm">Work</a><a href="#about" data-vi="Giới thiệu">About</a><button id="lang">VI</button><a class="outline" href="https://github.com/trirk2008-max">GitHub ↗</a></nav></header>
+<main><section id="hero"><div><small>ROBLOX &nbsp; / &nbsp; ENVIRONMENT ARTIST</small><h1>HIEV<span>88</span></h1><p>Builder &amp; 3D Modeler</p><a class="cta" href="#work" data-vi="Xem tác phẩm　↓">Explore work　↓</a></div>
+<div class="controls"><button id="feature"></button><button class="round" id="prev" aria-label="Previous">←</button><button class="round" id="next" aria-label="Next">→</button></div></section>
+<section id="work"><h2 data-vi="Bộ sưu tập">Selected work</h2><div id="filters"></div><div id="grid"></div></section>
+<section id="about"><small>HIEV88 / ROBLOX</small><h2 data-vi="Giới thiệu">About me</h2><p data-vi="Mình là HIEV88, chuyên dựng môi trường và mô hình 3D cho Roblox. Mình bắt đầu với địa hình và lối di chuyển, sau đó dùng kiến trúc, cây cối và ánh sáng để tạo nét riêng cho từng không gian.">I'm HIEV88, a Roblox builder and 3D modeler. I start with terrain and the paths players take, then use architecture, foliage and lighting to give each space its own character.</p><a class="cta" href="https://github.com/trirk2008-max">GitHub ↗</a></section></main>
+<footer>© HIEV88 <a href="admin/">Admin ↗</a><a href="#">↑</a></footer>
+<dialog id="viewer"><button id="closeBtn" class="round" aria-label="Close">×</button><img id="large" alt=""><div class="info"><div><small id="tag"></small><h3 id="title"></h3><p id="desc"></p></div><div class="pair"><button class="round" id="back" aria-label="Previous">←</button><button class="round" id="forward" aria-label="Next">→</button></div></div></dialog>
+<script type="module">
+const $=id=>document.getElementById(id), cats={All:'Tất cả',Worlds:'Bối cảnh',Nature:'Thiên nhiên',Architecture:'Kiến trúc',Stylized:'Cách điệu'}
+let vi=localStorage.language==='vi',cat='All',pos=0,h=0,list=[],active=[]
+const data=await fetch('gallery.json').then(r=>r.json()), slides=['2','3','13','20'].map(id=>data.find(a=>a.id===id)).filter(Boolean)
+function hero(step=0){
+ h=(h+step+slides.length)%slides.length
+ $('hero').style.backgroundImage='url(images/'+slides[h].id+'.webp)'
+ $('feature').textContent='0'+(h+1)+'  /  0'+slides.length+'     '+slides[h].title+' ↗'
+}
+function show(i){
+ pos=(i+active.length)%active.length
+ const a=active[pos]
+ $('large').src='images/'+a.id+'.webp';$('large').alt=a.title
+ $('tag').textContent=(pos+1)+' / '+active.length+'　 ·　 '+(vi?cats[a.category]:a.category)
+ $('title').textContent=a.title;$('desc').textContent=vi?a.vi:a.en
+ $('viewer').showModal()
+}
+function render(){
+ document.documentElement.lang=vi?'vi':'en'
+ document.querySelectorAll('[data-vi]').forEach(el=>{el.dataset.en??=el.textContent;el.textContent=vi?el.dataset.vi:el.dataset.en})
+ $('lang').textContent=vi?'EN':'VI'
+ $('filters').replaceChildren()
+ for(const c in cats){
+ const b=document.createElement('button');b.textContent=(vi?cats[c]:c)+'  '+data.filter(a=>c==='All'||a.category===c).length;b.setAttribute('aria-pressed',c===cat);b.onclick=()=>{cat=c;render()};$('filters').append(b)}
+ list=data.filter(a=>cat==='All'||a.category===cat)
+ $('grid').replaceChildren()
+ list.forEach((a,i)=>{
+ let b=document.createElement('button')
+ b.innerHTML='<div><img loading="lazy" alt=""><span>↗</span></div><small></small><h3></h3><p></p>'
+ b.querySelector('img').src='images/'+a.id+'s.webp'
+ b.querySelector('small').textContent=vi?cats[a.category]:a.category
+ b.querySelector('h3').textContent=a.title;b.querySelector('p').textContent=vi?a.vi:a.en
+ b.onclick=()=>{active=list;show(i)};$('grid').append(b)
+ })
+}
+$('lang').onclick=()=>{vi=!vi;localStorage.language=vi?'vi':'en';render()}
+$('prev').onclick=()=>hero(-1);$('next').onclick=()=>hero(1)
+$('feature').onclick=()=>{active=slides;show(h)}
+$('closeBtn').onclick=()=>$('viewer').close()
+$('back').onclick=()=>show(pos-1);$('forward').onclick=()=>show(pos+1)
+$('viewer').onkeydown=e=>{if(e.key==='ArrowLeft')show(pos-1);if(e.key==='ArrowRight')show(pos+1)}
+let x;$('large').ontouchstart=e=>x=e.touches[0].clientX;$('large').ontouchend=e=>{let d=x-e.changedTouches[0].clientX;if(Math.abs(d)>60)show(pos+Math.sign(d))}
+hero();render()
+</script></html>
