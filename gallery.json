@@ -1,0 +1,282 @@
+[
+ {
+  "id": "2",
+  "title": "Sunfall",
+  "category": "Worlds",
+  "en": "The last light of day traces a river between timber balconies and a wooded bank.",
+  "vi": "N\u1eafng cu\u1ed1i ng\u00e0y men theo d\u00f2ng s\u00f4ng gi\u1eefa nh\u1eefng ban c\u00f4ng g\u1ed7 v\u00e0 b\u1edd c\u00e2y."
+ },
+ {
+  "id": "3",
+  "title": "Cherry Walk",
+  "category": "Worlds",
+  "en": "A winding garden path passes beneath a canopy of pink blossoms.",
+  "vi": "L\u1ed1i \u0111i u\u1ed1n quanh khu v\u01b0\u1eddn d\u01b0\u1edbi t\u00e1n hoa anh \u0111\u00e0o."
+ },
+ {
+  "id": "13",
+  "title": "Highland Ruins",
+  "category": "Worlds",
+  "en": "Broken stone walls lead the eye across the valley to the mountains beyond.",
+  "vi": "Nh\u1eefng \u0111o\u1ea1n t\u01b0\u1eddng \u0111\u00e1 \u0111\u1ed5 d\u1eabn t\u1ea7m m\u1eaft qua thung l\u0169ng t\u1edbi d\u00e3y n\u00fai xa."
+ },
+ {
+  "id": "15",
+  "title": "Market Square",
+  "category": "Architecture",
+  "en": "Half-timbered houses frame a market square scattered with wooden crates.",
+  "vi": "Nh\u1eefng ng\u00f4i nh\u00e0 khung g\u1ed7 bao quanh qu\u1ea3ng tr\u01b0\u1eddng ch\u1ee3 v\u1edbi c\u00e1c ki\u1ec7n h\u00e0ng."
+ },
+ {
+  "id": "20",
+  "title": "Harbor Haze",
+  "category": "Architecture",
+  "en": "Low sunlight stretches the shadows of cranes and containers across the docks.",
+  "vi": "N\u1eafng xi\u00ean k\u00e9o d\u00e0i b\u00f3ng c\u1ea7n c\u1ea9u v\u00e0 container tr\u00ean b\u1ebfn c\u1ea3ng."
+ },
+ {
+  "id": "27",
+  "title": "Coral Basin",
+  "category": "Stylized",
+  "en": "An overhead view reveals the paths linking the colorful clusters of the island.",
+  "vi": "G\u00f3c nh\u00ecn t\u1eeb tr\u00ean cao cho th\u1ea5y c\u00e1c l\u1ed1i \u0111i n\u1ed1i nh\u1eefng c\u1ee5m \u0111\u1ecba h\u00ecnh r\u1ef1c m\u00e0u tr\u00ean \u0111\u1ea3o."
+ },
+ {
+  "id": "39",
+  "title": "Deep Woods",
+  "category": "Nature",
+  "en": "Sunlight filters through tall trunks onto the ferns covering the forest floor.",
+  "vi": "N\u1eafng xuy\u00ean qua nh\u1eefng th\u00e2n c\u00e2y cao, r\u1ecdi xu\u1ed1ng l\u1edbp d\u01b0\u01a1ng x\u1ec9."
+ },
+ {
+  "id": "29",
+  "title": "Match Day",
+  "category": "Architecture",
+  "en": "A running track wraps around the pitch beneath tiers of red and blue seating.",
+  "vi": "\u0110\u01b0\u1eddng ch\u1ea1y \u00f4m quanh s\u00e2n b\u00f3ng b\u00ean d\u01b0\u1edbi kh\u00e1n \u0111\u00e0i \u0111\u1ecf xanh."
+ },
+ {
+  "id": "4",
+  "title": "River District",
+  "category": "Worlds",
+  "en": "Stacked riverside buildings follow the bend of a broad channel.",
+  "vi": "C\u00e1c t\u1ea7ng nh\u00e0 ven s\u00f4ng ch\u1ea1y d\u1ecdc theo kh\u00fac quanh c\u1ee7a d\u00f2ng n\u01b0\u1edbc."
+ },
+ {
+  "id": "5",
+  "title": "Mountain Temple",
+  "category": "Worlds",
+  "en": "A tiered temple rises above the trees on a steep hillside.",
+  "vi": "Ng\u00f4i \u0111\u1ec1n nhi\u1ec1u t\u1ea7ng nh\u00f4 kh\u1ecfi t\u00e1n c\u00e2y tr\u00ean s\u01b0\u1eddn n\u00fai."
+ },
+ {
+  "id": "6",
+  "title": "Ash Valley",
+  "category": "Nature",
+  "en": "Backlit rocks break up the bright opening between two ridges.",
+  "vi": "\u0110\u00e1 ng\u01b0\u1ee3c s\u00e1ng chia nh\u1ecf kho\u1ea3ng tr\u1eddi r\u1ef1c s\u00e1ng gi\u1eefa hai s\u01b0\u1eddn n\u00fai."
+ },
+ {
+  "id": "7",
+  "title": "Hidden Shrine",
+  "category": "Worlds",
+  "en": "Deep eaves shelter a quiet corner of the woodland shrine.",
+  "vi": "M\u00e1i hi\u00ean r\u1ed9ng che m\u1ed9t g\u00f3c \u0111\u1ec1n y\u00ean t\u0129nh gi\u1eefa r\u1eebng."
+ },
+ {
+  "id": "8",
+  "title": "Forest Light",
+  "category": "Nature",
+  "en": "A bright clearing opens beyond layers of shadowed leaves.",
+  "vi": "Kho\u1ea3ng r\u1eebng ng\u1eadp n\u1eafng hi\u1ec7n ra sau nhi\u1ec1u l\u1edbp l\u00e1 t\u1ed1i."
+ },
+ {
+  "id": "9",
+  "title": "Dusk Pavilion",
+  "category": "Worlds",
+  "en": "A low orange sky silhouettes the roofline and garden trees.",
+  "vi": "B\u1ea7u tr\u1eddi cam l\u00e0m n\u1ed5i \u0111\u01b0\u1eddng vi\u1ec1n m\u00e1i nh\u00e0 v\u00e0 c\u00e2y trong v\u01b0\u1eddn."
+ },
+ {
+  "id": "10",
+  "title": "Spring Garden",
+  "category": "Worlds",
+  "en": "Flowering trees mark the edges of a sunlit garden walkway.",
+  "vi": "Nh\u1eefng h\u00e0ng c\u00e2y n\u1edf hoa vi\u1ec1n hai b\u00ean l\u1ed1i \u0111i \u0111\u1ea7y n\u1eafng."
+ },
+ {
+  "id": "11",
+  "title": "Ember Pass",
+  "category": "Nature",
+  "en": "A narrow gap in the cliffs frames the glowing horizon.",
+  "vi": "Khe h\u1eb9p gi\u1eefa hai v\u00e1ch n\u00fai m\u1edf ra \u0111\u01b0\u1eddng ch\u00e2n tr\u1eddi \u0111\u1ecf r\u1ef1c."
+ },
+ {
+  "id": "12",
+  "title": "Overgrown Walls",
+  "category": "Worlds",
+  "en": "Vegetation spills over the stonework of an abandoned hillside complex.",
+  "vi": "C\u00e2y c\u1ecf ph\u1ee7 k\u00edn nh\u1eefng b\u1ee9c t\u01b0\u1eddng \u0111\u00e1 c\u1ee7a khu ph\u1ebf t\u00edch tr\u00ean \u0111\u1ed3i."
+ },
+ {
+  "id": "14",
+  "title": "The Barricade",
+  "category": "Architecture",
+  "en": "Street obstacles create a staggered route between rows of buildings.",
+  "vi": "C\u00e1c ch\u01b0\u1edbng ng\u1ea1i v\u1eadt t\u1ea1o l\u1ed1i \u0111i so le gi\u1eefa hai d\u00e3y nh\u00e0."
+ },
+ {
+  "id": "16",
+  "title": "Supply Route",
+  "category": "Architecture",
+  "en": "A tanker and scattered supplies narrow the passage through town.",
+  "vi": "Xe b\u1ed3n v\u00e0 c\u00e1c ki\u1ec7n h\u00e0ng thu h\u1eb9p l\u1ed1i xuy\u00ean qua th\u1ecb tr\u1ea5n."
+ },
+ {
+  "id": "17",
+  "title": "Timber Lane",
+  "category": "Architecture",
+  "en": "Exposed beams and pale plaster give the lane a repeating geometric rhythm.",
+  "vi": "D\u1ea7m g\u1ed7 v\u00e0 t\u01b0\u1eddng s\u00e1ng t\u1ea1o nh\u1eefng m\u1ea3ng h\u00ecnh h\u1ecdc l\u1eb7p l\u1ea1i d\u1ecdc ph\u1ed1."
+ },
+ {
+  "id": "18",
+  "title": "Old Town",
+  "category": "Architecture",
+  "en": "Steep roofs and intersecting streets surround a broad junction.",
+  "vi": "Nh\u1eefng m\u00e1i nh\u00e0 d\u1ed1c bao quanh ng\u00e3 \u0111\u01b0\u1eddng r\u1ed9ng."
+ },
+ {
+  "id": "19",
+  "title": "Freight Yard",
+  "category": "Architecture",
+  "en": "Bright cargo containers stand out against the dark asphalt of the yard.",
+  "vi": "Nh\u1eefng container r\u1ef1c m\u00e0u n\u1ed5i b\u1eadt tr\u00ean n\u1ec1n nh\u1ef1a t\u1ed1i c\u1ee7a b\u00e3i h\u00e0ng."
+ },
+ {
+  "id": "21",
+  "title": "Frost Peak",
+  "category": "Stylized",
+  "en": "An icy skyline rises from a saturated blue sea.",
+  "vi": "Nh\u1eefng \u0111\u1ec9nh b\u0103ng v\u01b0\u01a1n l\u00ean gi\u1eefa m\u1eb7t bi\u1ec3n xanh \u0111\u1eadm."
+ },
+ {
+  "id": "22",
+  "title": "Ice Docks",
+  "category": "Stylized",
+  "en": "Parallel piers extend from the snowy shoreline into open water.",
+  "vi": "C\u00e1c c\u1ea7u t\u00e0u song song v\u01b0\u01a1n t\u1eeb b\u1edd tuy\u1ebft ra bi\u1ec3n."
+ },
+ {
+  "id": "23",
+  "title": "Pine Camp",
+  "category": "Stylized",
+  "en": "Blocky tree crowns shade a grassy campsite.",
+  "vi": "T\u00e1n c\u00e2y h\u00ecnh kh\u1ed1i \u0111\u1ed5 b\u00f3ng tr\u00ean b\u00e3i c\u1ecf n\u01a1i c\u1eafm tr\u1ea1i."
+ },
+ {
+  "id": "24",
+  "title": "Tidal Arch",
+  "category": "Stylized",
+  "en": "A rocky arch spans the water between two stretches of coast.",
+  "vi": "V\u00f2m \u0111\u00e1 b\u1eafc qua m\u1eb7t n\u01b0\u1edbc gi\u1eefa hai d\u1ea3i b\u1edd bi\u1ec3n."
+ },
+ {
+  "id": "25",
+  "title": "Desert Port",
+  "category": "Stylized",
+  "en": "Sandy terraces step down toward a long wooden pier.",
+  "vi": "C\u00e1c t\u1ea7ng \u0111\u1ecba h\u00ecnh m\u00e0u c\u00e1t th\u1ea5p d\u1ea7n v\u1ec1 ph\u00eda c\u1ea7u t\u00e0u g\u1ed7."
+ },
+ {
+  "id": "26",
+  "title": "Crimson Isle",
+  "category": "Stylized",
+  "en": "Dark terrain contrasts with red accents along the island edge.",
+  "vi": "\u0110\u1ecba h\u00ecnh t\u1ed1i t\u01b0\u01a1ng ph\u1ea3n v\u1edbi c\u00e1c \u0111i\u1ec3m nh\u1ea5n \u0111\u1ecf ven \u0111\u1ea3o."
+ },
+ {
+  "id": "28",
+  "title": "Lagoon",
+  "category": "Stylized",
+  "en": "Steep canyon walls enclose a bright turquoise pool.",
+  "vi": "V\u00e1ch \u0111\u00e1 d\u1ef1ng \u0111\u1ee9ng \u00f4m l\u1ea5y h\u1ed3 n\u01b0\u1edbc xanh ng\u1ecdc."
+ },
+ {
+  "id": "30",
+  "title": "The Descent",
+  "category": "Nature",
+  "en": "A faint blue opening gives depth to a near-black passage.",
+  "vi": "\u00d4 s\u00e1ng xanh m\u1edd t\u1ea1o chi\u1ec1u s\u00e2u cho l\u1ed1i \u0111i g\u1ea7n nh\u01b0 t\u1ed1i \u0111en."
+ },
+ {
+  "id": "31",
+  "title": "Underground",
+  "category": "Nature",
+  "en": "Cold light outlines the uneven walls of a subterranean corridor.",
+  "vi": "\u00c1nh s\u00e1ng l\u1ea1nh ph\u00e1c r\u00f5 v\u00e1ch g\u1ed3 gh\u1ec1 c\u1ee7a h\u00e0nh lang ng\u1ea7m."
+ },
+ {
+  "id": "32",
+  "title": "Moonlit Meadow",
+  "category": "Nature",
+  "en": "Blue light pools in the grass below a dark tree line.",
+  "vi": "\u00c1nh xanh \u0111\u1ecdng tr\u00ean th\u1ea3m c\u1ecf b\u00ean d\u01b0\u1edbi h\u00e0ng c\u00e2y t\u1ed1i."
+ },
+ {
+  "id": "33",
+  "title": "Morning Mist",
+  "category": "Nature",
+  "en": "Layers of mist separate distant trees across the plains.",
+  "vi": "T\u1eebng l\u1edbp s\u01b0\u01a1ng t\u00e1ch nh\u1eefng h\u00e0ng c\u00e2y xa tr\u00ean \u0111\u1ed3ng b\u1eb1ng."
+ },
+ {
+  "id": "34",
+  "title": "Golden Pines",
+  "category": "Nature",
+  "en": "Warm light falls between tall pines at the edge of a clearing.",
+  "vi": "N\u1eafng \u1ea5m len gi\u1eefa nh\u1eefng c\u00e2y th\u00f4ng cao b\u00ean b\u00eca r\u1eebng."
+ },
+ {
+  "id": "35",
+  "title": "Forest Outpost",
+  "category": "Worlds",
+  "en": "Wooden structures sit in the long shadows of the forest.",
+  "vi": "Nh\u1eefng c\u00f4ng tr\u00ecnh g\u1ed7 n\u1eb1m d\u01b0\u1edbi b\u00f3ng c\u00e2y tr\u1ea3i d\u00e0i."
+ },
+ {
+  "id": "36",
+  "title": "Quiet Road",
+  "category": "Nature",
+  "en": "A grassy lane runs between rustic buildings toward the trees.",
+  "vi": "\u0110\u01b0\u1eddng c\u1ecf ch\u1ea1y gi\u1eefa nh\u1eefng ng\u00f4i nh\u00e0 m\u1ed9c m\u1ea1c v\u1ec1 ph\u00eda r\u1eebng."
+ },
+ {
+  "id": "38",
+  "title": "Autumn Trail",
+  "category": "Nature",
+  "en": "Amber foliage surrounds a narrow woodland trail.",
+  "vi": "T\u00e1n l\u00e1 m\u00e0u h\u1ed5 ph\u00e1ch bao quanh con \u0111\u01b0\u1eddng m\u00f2n nh\u1ecf."
+ },
+ {
+  "id": "40",
+  "title": "Whiteout",
+  "category": "Nature",
+  "en": "A muted horizon nearly disappears behind dense gray mist.",
+  "vi": "\u0110\u01b0\u1eddng ch\u00e2n tr\u1eddi g\u1ea7n nh\u01b0 bi\u1ebfn m\u1ea5t sau l\u1edbp s\u01b0\u01a1ng x\u00e1m d\u00e0y."
+ },
+ {
+  "id": "41",
+  "title": "City Limits",
+  "category": "Architecture",
+  "en": "A rooftop view looks out over a hazy urban district.",
+  "vi": "G\u00f3c nh\u00ecn t\u1eeb m\u00e1i nh\u00e0 tr\u1ea3i ra khu \u0111\u00f4 th\u1ecb m\u1edd s\u01b0\u01a1ng."
+ },
+ {
+  "id": "42",
+  "title": "Container Port",
+  "category": "Architecture",
+  "en": "An elevated view shows the grid of cargo lanes and stacked containers.",
+  "vi": "G\u00f3c nh\u00ecn cao cho th\u1ea5y m\u1ea1ng \u0111\u01b0\u1eddng v\u1eadn chuy\u1ec3n gi\u1eefa c\u00e1c ch\u1ed3ng container."
+ }
+]
