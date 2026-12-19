@@ -8,3 +8,5 @@ html:has(dialog[open]){overflow:hidden}dialog{width:100vw;height:100dvh;max-widt
 @media(max-width:1000px){#grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:680px){#grid{grid-template-columns:1fr;gap:32px}nav{gap:16px;font-size:14px}.outline{display:none}.brand{font-size:17px;gap:4px}svg{width:24px}#hero{background-position:62% center;padding-top:15px}#hero:before{background:linear-gradient(#09090999,transparent 27%,#09090990 55%,var(--bg))}#filters button{padding:9px 11px;font-size:13px}#work{padding-top:20px}.info{align-items:start;flex-direction:column}dialog{padding:12px}#large{max-height:60vh}.pair{align-self:center}small{letter-spacing:1.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#grid img{transition:none}}
+
+#grid .portrait{grid-row:span 2}#grid .portrait div{aspect-ratio:811/1174}#grid .portrait img{object-fit:contain}
